@@ -1,0 +1,121 @@
+This is openocd.info, produced by makeinfo version 6.5 from
+openocd.texi.
+
+This User's Guide documents release 0.12.0, dated 25 March 2026, of the
+Open On-Chip Debugger (OpenOCD).
+
+   * Copyright (C) 2008-2022 The OpenOCD Project
+   * Copyright (C) 2007-2008 Spencer Oliver <spen@spen-soft.co.uk>
+   * Copyright (C) 2008-2010 Oyvind Harboe <oyvind.harboe@zylin.com>
+   * Copyright (C) 2008 Duane Ellis <openocd@duaneellis.com>
+   * Copyright (C) 2009-2010 David Brownell
+
+     Permission is granted to copy, distribute and/or modify this
+     document under the terms of the GNU Free Documentation License,
+     Version 1.2 or any later version published by the Free Software
+     Foundation; with no Invariant Sections, no Front-Cover Texts, and
+     no Back-Cover Texts.  A copy of the license is included in the
+     section entitled "GNU Free Documentation License".
+INFO-DIR-SECTION Development
+START-INFO-DIR-ENTRY
+* OpenOCD: (openocd).      OpenOCD User's Guide
+END-INFO-DIR-ENTRY
+
+
+Indirect:
+openocd.info-1: 989
+openocd.info-2: 334255
+
+Tag Table:
+(Indirect)
+Node: Top989
+Node: About3449
+Node: Developers7781
+Node: Debug Adapter Hardware11121
+Node: About Jim-Tcl23358
+Node: Running25503
+Node: OpenOCD Project Setup30899
+Ref: OpenOCD Project Setup-Footnote-150851
+Ref: OpenOCD Project Setup-Footnote-251191
+Ref: OpenOCD Project Setup-Footnote-351459
+Node: Config File Guidelines51787
+Ref: theinitboardprocedure62966
+Ref: theinittargetsprocedure74306
+Ref: translatingconfigurationfiles77978
+Ref: Config File Guidelines-Footnote-179229
+Node: Server Configuration79304
+Ref: configurationstage79626
+Ref: enteringtherunstage81101
+Ref: tcpipports84554
+Ref: gdb_port85049
+Ref: gdbconfiguration87307
+Ref: gdbbreakpointoverride87622
+Ref: gdbflashprogram87997
+Ref: eventpolling89506
+Node: Debug Adapter Configuration91942
+Ref: adapter gpio94168
+Ref: hla_interface125208
+Ref: st_link_dap_interface126767
+Ref: swimtransport143671
+Ref: jtagspeed144438
+Node: Reset Configuration147400
+Ref: srstandtrstissues150328
+Ref: reset_config154510
+Node: TAP Declaration162422
+Ref: enablinganddisablingtaps174336
+Ref: autoprobing176983
+Ref: dapdeclaration179638
+Ref: dap_create180152
+Ref: DAP subcommand apreg182978
+Ref: TAP Declaration-Footnote-1186367
+Node: CPU Configuration186567
+Ref: targettypes189461
+Ref: targetconfiguration193991
+Ref: rtostype199785
+Ref: gdbportoverride201052
+Ref: targetcurstate206079
+Ref: targetevents208067
+Node: Flash Commands215113
+Ref: norconfiguration216646
+Ref: flashprogrammingcommands219883
+Ref: flashprotect227663
+Ref: program228489
+Ref: flashdriverlist228769
+Ref: at91sam3252030
+Ref: atsame5255386
+Ref: nandconfiguration318151
+Ref: nanddriverlist328537
+Node: Flash Programming334255
+Node: PLD/FPGA Commands335868
+Node: General Commands338241
+Ref: debuglevel341213
+Ref: targetstatehandling342518
+Ref: resetcommand348343
+Ref: memoryaccess350762
+Ref: imageaccess352630
+Node: Architecture and Core Commands360369
+Ref: armhardwaretracing360839
+Ref: traceportdrivers368753
+Ref: armcrosstrigger370484
+Ref: arm9vectorcatch380102
+Ref: xscalevectorcatch388007
+Ref: add-reg-type-struct428696
+Ref: softwaredebugmessagesandtracing441188
+Node: JTAG Commands444657
+Node: Boundary Scan Commands452147
+Node: Utility Commands457857
+Node: GDB and OpenOCD459702
+Ref: programmingusinggdb464814
+Ref: gdbmeminspect466460
+Ref: gdbrtossupport468397
+Ref: usingopenocdsmpwithgdb470939
+Node: Tcl Scripting API471613
+Node: FAQ475096
+Ref: faqrtck475206
+Ref: faqtaporder487097
+Node: Tcl Crash Course488863
+Node: License500871
+Node: OpenOCD Concept Index523283
+Node: Command and Driver Index547345
+
+End Tag Table

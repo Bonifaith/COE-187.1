@@ -1,0 +1,2 @@
+# Load Sysbuild board Kconfig descriptions.
+osource "E:/IIT/esp_zephyr/zephyr/boards/espressif/esp32_devkitc/Kconfig.sysbuild"

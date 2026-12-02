@@ -1,0 +1,62 @@
+cmake:
+  application:
+    configuration-dir: 'E:/IIT/esp_zephyr/zephyrproject/my_app'
+    source-dir: 'E:/IIT/esp_zephyr/zephyrproject/my_app'
+  board:
+    name: 'esp32_devkitc'
+    path:
+     - 'E:/IIT/esp_zephyr/zephyr/boards/espressif/esp32_devkitc'
+    qualifiers: 'esp32/procpu'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - 'E:/IIT/esp_zephyr/zephyr/dts/bindings'
+    files:
+     - 'E:/IIT/esp_zephyr/zephyr/boards/espressif/esp32_devkitc/esp32_devkitc_procpu.dts'
+     - 'E:/IIT/esp_zephyr/zephyrproject/my_app/app.overlay'
+    include-dirs:
+     - 'E:/IIT/esp_zephyr/modules/hal/ambiq/dts'
+     - 'E:/IIT/esp_zephyr/modules/hal/atmel/include'
+     - 'E:/IIT/esp_zephyr/modules/hal/bouffalolab/include'
+     - 'E:/IIT/esp_zephyr/modules/hal/bouffalolab/include/zephyr'
+     - 'E:/IIT/esp_zephyr/modules/hal/gigadevice/include'
+     - 'E:/IIT/esp_zephyr/modules/hal/infineon/dts'
+     - 'E:/IIT/esp_zephyr/modules/hal/microchip/include'
+     - 'E:/IIT/esp_zephyr/modules/hal/microchip/dts'
+     - 'E:/IIT/esp_zephyr/modules/hal/nuvoton/dts'
+     - 'E:/IIT/esp_zephyr/modules/hal/nxp/dts'
+     - 'E:/IIT/esp_zephyr/modules/hal/stm32/dts'
+     - 'E:/IIT/esp_zephyr/zephyr/include'
+     - 'E:/IIT/esp_zephyr/zephyr/include/zephyr'
+     - 'E:/IIT/esp_zephyr/zephyr/dts/common'
+     - 'E:/IIT/esp_zephyr/zephyr/dts/vendor'
+     - 'E:/IIT/esp_zephyr/zephyr/dts/tricore'
+     - 'E:/IIT/esp_zephyr/zephyr/dts/rx'
+     - 'E:/IIT/esp_zephyr/zephyr/dts/x86'
+     - 'E:/IIT/esp_zephyr/zephyr/dts/xtensa'
+     - 'E:/IIT/esp_zephyr/zephyr/dts/sparc'
+     - 'E:/IIT/esp_zephyr/zephyr/dts/riscv'
+     - 'E:/IIT/esp_zephyr/zephyr/dts/posix'
+     - 'E:/IIT/esp_zephyr/zephyr/dts/arm64'
+     - 'E:/IIT/esp_zephyr/zephyr/dts/arm'
+     - 'E:/IIT/esp_zephyr/zephyr/dts/arc'
+     - 'E:/IIT/esp_zephyr/zephyr/dts'
+    user-files:
+     - 'E:/IIT/esp_zephyr/zephyrproject/my_app/app.overlay'
+  kconfig:
+    files:
+     - 'E:/IIT/esp_zephyr/zephyr/boards/espressif/esp32_devkitc/esp32_devkitc_procpu_defconfig'
+     - 'E:/IIT/esp_zephyr/zephyrproject/my_app/prj.conf'
+    user-files:
+     - 'E:/IIT/esp_zephyr/zephyrproject/my_app/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: 'E:/IIT/esp_zephyr/zephyr-sdk-1.0.1'
+  zephyr:
+    version: '4.5.99'
+    zephyr-base: 'E:/IIT/esp_zephyr/zephyr'
+version: '0.1.0'
+west:
+  command: 'E:\IIT\esp_zephyr\.venv\Scripts\west build -p always -b esp32_devkitc/esp32/procpu'
+  topdir: 'E:\IIT\esp_zephyr'
+  version: '1.5.0'

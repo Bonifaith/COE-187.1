@@ -1,0 +1,1 @@
+"mcuboot":"E:/IIT/esp_zephyr/bootloader/mcuboot":"E:/IIT/esp_zephyr/bootloader/mcuboot/boot/zephyr/sysbuild"

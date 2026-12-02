@@ -1,0 +1,6 @@
+/ {
+    zephyr,user {
+        trig-gpios = <&gpio0 14 GPIO_ACTIVE_HIGH>;
+        echo-gpios = <&gpio0 27 GPIO_ACTIVE_HIGH>;
+    };
+};

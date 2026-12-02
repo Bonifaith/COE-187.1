@@ -1,0 +1,12 @@
+activate env:
+cd .. && .venv\Scripts\activate.bat && cd /d E:\IIT\esp_zephyr\zephyrproject\my_app
+
+clean and make/build:
+clean - rmdir /s /q build
+clean and make - west build -p always -b esp32_devkitc/esp32/procpu
+
+flash:
+west flash --esp-device COMX
+
+monitor:
+west espressif monitor --port COMX
